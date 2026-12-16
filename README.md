@@ -23,6 +23,11 @@ FiveM ما يحمّل Ultimate ASI Loader، لكن OptiScaler (الأبسكيل�
 
 ## التركيب
 
+**الطريقة السريعة:** فك ملف الـ build، وحط `nvngx_latewarp.dll` جنب `install.bat`، وسكّر FiveM، وشغّل `install.bat`.
+هو ينسخ الملفات ويفعّل `LoadAsiPlugins=true` في `OptiScaler.ini`، ويحفظ نسخة احتياطية `OptiScaler.ini.bak`.
+
+**يدوياً:**
+
 1. افتح `%localappdata%\FiveM\FiveM.app\plugins`. هنا ملف OptiScaler (عادة `dxgi.dll`) و`OptiScaler.ini`.
 2. في `OptiScaler.ini` تحت `[Plugins]` خلّه كذا:
    ```ini

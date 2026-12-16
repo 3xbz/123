@@ -38,5 +38,6 @@ cl /nologo /std:c++20 /O2 /EHsc /MD /LD /W3 /permissive- /utf-8 /DUNICODE /D_UNI
   /Fo:build\obj\ /Fe:build\FrameWarp.asi /link /NOLOGO /IMPLIB:build\obj\FrameWarp.lib /DEBUG /OPT:REF /OPT:ICF /PDB:build\FrameWarp.pdb ^
   "%NGX%\lib\Windows_x86_64\nvsdk_ngx_d.lib" d3d11.lib d3d12.lib dxgi.lib dxguid.lib d3dcompiler.lib user32.lib advapi32.lib version.lib || exit /b 1
 copy /y FrameWarp.ini build\ >nul
+copy /y install.bat build\ >nul
 echo.
 echo Built %~dp0build\FrameWarp.asi
